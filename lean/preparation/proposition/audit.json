@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The source starts at one, represented by index zero. Zero is excluded as a term and as a required output.",
+      "clause": "source-claim",
+      "conclusion": "No term repeats by the inclusive freshness condition. Existence of a preimage for each positive integer completes the permutation.",
+      "definitions": "The finite prime support counts each prime divisor once. An existential natural cube root tests its sum after adding the adjacent terms.",
+      "dependencies": "The least element relation includes membership. Natural prime factors form a finite set, avoiding repeated factors such as the two threes in forty-five.",
+      "hypotheses": "The initial value is one. Least membership requires positivity and comparison against every unused admissible successor, excluding all earlier terms through the current index.",
+      "nonvacuity": "Five times any positive power of three has prime sum eight. Subtracting the current term yields arbitrarily large unused admissible neighbors, so least choices continue indefinitely.",
+      "quantifiers": "One infinite sequence must realize every strictly positive natural at some natural index.",
+      "scope_and_credit": "The September comment receives conjecture credit while the original definition is credited separately. No finite computation establishes the infinite claim.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3d7957384fde1552ae18206a92ce017e80c56778c1d97c8b99dc27a81da9b9d4",
+  "repository": "lean4human/L4H-20261214-162155-1466-CubePrimeFactorSumSequenceIsPermutation",
+  "reviewer_operation": "site-review-9KlpvbcY7-p1z7H1qOMy9G89B0BjlFnH7KIrGMvdl8E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line six asks for a permutation. Freshness supplies injectivity and the final positive-value quantifier supplies surjectivity. Both languages preserve the least choice and distinct prime support. The fixed manuscript quotes the source clause and the Lean declaration covers its domain, indexing convention and full conclusion.",
+  "source_digest": "f09e098989f9ede727b5925e3716f3d35a8fcd21ddc19c914e2111cd5d07223f",
+  "target_id": "proposition"
+}
